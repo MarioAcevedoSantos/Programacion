@@ -27,7 +27,7 @@ public static void main(String[] args) {
                 if (palabras[i].equalsIgnoreCase(colores[j])) {
                     resultado[posicion] = palabras[i];
                     posicion++;
-                    break;
+                    
                 }
             }
         }
@@ -41,7 +41,7 @@ public static void main(String[] args) {
 
                 if (palabras[i].equalsIgnoreCase(colores[j])) {
                     esColor = true;
-                    break;
+              
                 }
             }
 
